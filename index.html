@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard · SafeNet</title>
+  <meta name="description" content="Your digital learning hub — build smarter digital habits, understand AI, and stay safe online." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script src="js/theme-bootstrap.js"></script>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body data-page="dashboard">
+<div class="app">
+
+  <!-- ================= SIDEBAR ================= -->
+  <aside class="sidebar" aria-label="Primary">
+    <a href="index.html" class="sidebar__brand" aria-label="SafeNet home">
+
+      <svg class="safenet-mark"
+          viewBox="0 0 48 48"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg">
+
+        <rect x="2" y="2" width="44" height="44" rx="14"
+              fill="#EFF6FF"/>
+
+        <path d="M31 14C28.5 11.5 23.5 11 19.5 13.5C15.5 16 16 21 20.5 23L27.5 26C32 28 32.5 33 28.5 35.5C24.5 38 19.5 37 17 34.5"
+              stroke="#2563EB"
+              stroke-width="3.2"
+              stroke-linecap="round"/>
+
+        <circle cx="31" cy="14" r="2.5" fill="#2563EB"/>
+        <circle cx="17" cy="35" r="2.5" fill="#2563EB"/>
+
+      </svg>
+
+      <div class="safenet-wordmark">
+        <div class="safenet-name">
+          Safe<span>Net</span>
+        </div>
+        <div class="safenet-tagline">
+          Empowering Digital Literacy
+        </div>
+      </div>
+
+    </a>
+
+
+
+    <nav class="sidebar__nav">
+      <div class="sidebar__section-label">Overview</div>
+      <a href="index.html" class="nav-item" data-page="dashboard"><i data-lucide="layout-dashboard"></i> Dashboard</a>
+
+      <div class="sidebar__section-label">Learning</div>
+      <a href="pages/ai-literacy.html" class="nav-item" data-page="ai-literacy"><i data-lucide="brain"></i> AI Literacy Center</a>
+      <a href="pages/cybersecurity.html" class="nav-item" data-page="cybersecurity"><i data-lucide="shield"></i> Cybersecurity</a>
+      <a href="pages/digital-privacy.html" class="nav-item" data-page="digital-privacy"><i data-lucide="lock"></i> Digital Privacy</a>
+      <a href="pages/prompt-engineering.html" class="nav-item" data-page="prompt-engineering"><i data-lucide="terminal"></i> Prompt Engineering</a>
+      <a href="pages/information-verification.html" class="nav-item" data-page="information-verification"><i data-lucide="search-check"></i> Information Verification</a>
+
+      <div class="sidebar__section-label">Tools</div>
+      <a href="pages/prompt-studio.html" class="nav-item" data-page="prompt-studio"><i data-lucide="sparkles"></i> Prompt Studio</a>
+      <a href="pages/phishing-checker.html" class="nav-item" data-page="phishing-checker"><i data-lucide="shield-alert"></i> Phishing Checker</a>
+
+      <div class="sidebar__section-label">Progress</div>
+      <a href="pages/assessment.html" class="nav-item" data-page="assessment"><i data-lucide="clipboard-check"></i> Assessment Center</a>
+      <a href="pages/analytics.html" class="nav-item" data-page="analytics"><i data-lucide="bar-chart-3"></i> Learning Analytics</a>
+
+      <div class="sidebar__section-label">More</div>
+      <a href="pages/resources.html" class="nav-item" data-page="resources"><i data-lucide="book-open"></i> Resources</a>
+      <a href="pages/about.html" class="nav-item" data-page="about"><i data-lucide="info"></i> About Project</a>
+    </nav>
+
+    <div class="sidebar__footer">
+      Phase 2 · Educational Content<br />
+      v0.2 · Learning Platform
+    </div>
+  </aside>
+
+  <!-- ================= MAIN ================= -->
+  <div class="main">
+
+    <!-- Topbar (Only One) -->
+    <header class="topbar">
+      <button class="topbar__mobile-toggle" aria-label="Open menu">
+        <i data-lucide="menu"></i>
+      </button>
+
+      <div class="breadcrumb">
+        <i data-lucide="home"></i>
+        <span>SafeNet</span>
+        <i data-lucide="chevron-right"></i>
+        <strong>Dashboard</strong>
+      </div>
+
+      <div class="topbar__spacer"></div>
+
+      <div class="search" style="position: relative;">
+        <i data-lucide="search"></i>
+        <input type="search" aria-label="Search" />
+      </div>
+
+      <button class="icon-btn" aria-label="Notifications">
+        <i data-lucide="bell"></i>
+        <span class="icon-btn__dot"></span>
+      </button>
+
+      <div class="avatar" aria-label="Profile">DS</div>
+    </header>
+
+    <!-- Content -->
+    <main class="content" style="padding-top: var(--s7);">
+
+
+      <!-- ============= 1. WELCOME HERO ============= -->
+      <section class="hero" style="padding: var(--s8); background: linear-gradient(135deg, #FFFFFF 0%, #EFF6FF 68%, #EAF3F1 100%); margin-bottom: var(--s8);">
+        <div>
+          <div class="hero__eyebrow" style="font-size: 13px;">Welcome back to SafeNet</div>
+          <h1 class="hero__title" style="font-size: 32px; line-height: 1.15;">
+            Master AI & Digital Safety<br>
+            <span style="color: var(--accent);">one focused lesson at a time.</span>
+          </h1>
+          <p class="hero__subtitle" style="margin-top: var(--s4); font-size: 15px; max-width: 50ch;">
+            Build smarter digital habits, understand how AI works, and protect your digital life from modern threats.
+          </p>
+          <div class="hero__actions" style="margin-top: var(--s5); gap: var(--s3);">
+            <a href="pages/ai-literacy.html" class="btn btn--primary btn--lg" style="height: 44px; padding: 0 var(--s5); font-size: 14px;">
+              Continue Learning <i data-lucide="arrow-right"></i>
+            </a>
+            <a href="pages/analytics.html" class="btn btn--secondary btn--lg" style="height: 44px; padding: 0 var(--s5); font-size: 14px;">
+              View Analytics <i data-lucide="bar-chart-3"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__art" aria-hidden="true">
+          <svg viewBox="0 0 320 280" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+            <defs>
+              <linearGradient id="hg1" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#2563EB" stop-opacity="0.95"/>
+                <stop offset="100%" stop-color="#0F766E"/>
+              </linearGradient>
+            </defs>
+            <circle cx="160" cy="140" r="110" fill="#FFFFFF" opacity="0.82"/>
+            <circle cx="160" cy="140" r="78" fill="none" stroke="#2563EB" stroke-opacity="0.4" stroke-width="2"/>
+            <circle cx="160" cy="140" r="52" fill="none" stroke="#2563EB" stroke-opacity="0.65" stroke-width="2.5"/>
+            <circle cx="160" cy="140" r="26" fill="url(#hg1)"/>
+            <circle cx="160" cy="140" r="26" fill="none" stroke="#1D4ED8" stroke-opacity="0.35" stroke-width="1.5"/>
+            <g stroke="#1D4ED8" stroke-opacity="0.32" stroke-width="1.4" stroke-dasharray="3 4">
+              <line x1="60" y1="60" x2="160" y2="140"/>
+              <line x1="260" y1="60" x2="160" y2="140"/>
+              <line x1="60" y1="220" x2="160" y2="140"/>
+              <line x1="260" y1="220" x2="160" y2="140"/>
+            </g>
+            <g fill="#1D4ED8">
+              <circle cx="60" cy="60" r="6"/>
+              <circle cx="260" cy="60" r="6"/>
+              <circle cx="60" cy="220" r="6"/>
+              <circle cx="260" cy="220" r="6"/>
+            </g>
+          </svg>
+        </div>
+      </section>
+
+      <!-- ============= 2. STATS ============= -->
+      <section class="section" style="margin-bottom: var(--s8);">
+        <div class="section__header" style="margin-bottom: var(--s5);">
+          <div>
+            <h2 class="section__title">Learning Overview</h2>
+            <p class="section__subtitle">Your performance and progress across all modules.</p>
+          </div>
+        </div>
+
+        <div class="stat-grid">
+          <div class="stat">
+            <div class="stat__icon" style="background: #EFF6FF; color: #2563EB;"><i data-lucide="trending-up"></i></div>
+            <div class="stat__value" id="dash-progress-val">0%</div>
+            <div class="stat__label">Overall Progress</div>
+            <span class="stat__delta" id="dash-progress-delta">Start learning to track</span>
+          </div>
+
+          <div class="stat">
+            <div class="stat__icon" style="background: #EAF3F1; color: #0F766E;"><i data-lucide="check-circle-2"></i></div>
+            <div class="stat__value" id="dash-lessons-val">0</div>
+            <div class="stat__label">Lessons Completed</div>
+            <span class="stat__delta">Keep up the great work</span>
+          </div>
+
+          <div class="stat">
+            <div class="stat__icon" style="background: #EEF3EC; color: #5D7159;"><i data-lucide="layers"></i></div>
+            <div class="stat__value" id="dash-total-val">0</div>
+            <div class="stat__label">Total Modules</div>
+            <span class="stat__delta">Across 5 tracks</span>
+          </div>
+
+          <div class="stat">
+            <div class="stat__icon" style="background: #F4EFE1; color: #8A6D2B;"><i data-lucide="award"></i></div>
+            <div class="stat__value">--</div>
+            <div class="stat__label">Quiz Average</div>
+            <span class="stat__delta">Quizzes coming soon</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============= 3. CONTINUE LEARNING ============= -->
+      <section class="section" style="margin-bottom: var(--s8);">
+        <div class="section__header" style="margin-bottom: var(--s5);">
+          <div>
+            <h2 class="section__title">Continue Learning</h2>
+            <p class="section__subtitle">Pick up right where you left off.</p>
+          </div>
+        </div>
+        <div id="continueLearningCard"></div>
+      </section>
+
+
+      <!-- ============= AI INSIGHTS ============= -->
+      <section class="section ai-insights-section">
+
+        <article class="ai-insight-card"
+                id="aiInsightCard"
+                role="button"
+                tabindex="0"
+                aria-expanded="false"
+                aria-controls="aiInsightDetails">
+
+          <!-- CARD HEADER -->
+          <div class="ai-insight-card__header">
+
+            <div class="ai-insight-card__identity">
+
+              <div class="ai-insight-card__icon">
+                <i data-lucide="sparkles"></i>
+              </div>
+
+              <div>
+                <h3>AI Learning Insight</h3>
+                <p>Your personalized learning update</p>
+              </div>
+
+            </div>
+
+            <div class="ai-insight-card__action">
+              <span id="aiInsightActionText">Explore insight</span>
+              <i data-lucide="chevron-down" id="aiInsightArrow"></i>
+            </div>
+
+          </div>
+
+          <!-- SHORT PREVIEW -->
+          <div class="ai-insight-card__preview">
+            <span class="ai-insight-card__label">
+              <i data-lucide="lightbulb"></i>
+              YOUR LEARNING INSIGHT
+            </span>
+
+            <p id="aiInsightText">
+              Analyzing your learning patterns...
+            </p>
+          </div>
+
+          <!-- EXPANDED CONTENT -->
+          <div class="ai-insight-card__details" id="aiInsightDetails">
+            <div class="ai-insight-card__details-inner">
+
+              <div class="ai-insight-card__divider"></div>
+
+              <div class="ai-insight-card__detail-content">
+                <div class="ai-insight-card__detail-icon">
+                  <i data-lucide="brain"></i>
+                </div>
+
+                <div>
+                  <h4>Your learning, understood</h4>
+                  <p>
+                    This insight reflects your learning activity.
+                    Keep progressing through your lessons to build
+                    stronger digital skills.
+                  </p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </article>
+
+      </section>
+
+      <!-- ============= 5. EXPLORE MODULES ============= -->
+      <section class="section" id="modules-section" style="margin-bottom: var(--s8);">
+        <div class="section__header" style="margin-bottom: var(--s5);">
+          <div>
+            <h2 class="section__title">Explore Learning Modules</h2>
+            <p class="section__subtitle">Focused tracks to build lasting digital literacy.</p>
+          </div>
+          <a href="pages/resources.html" class="section__link">
+            Browse all <i data-lucide="arrow-up-right"></i>
+          </a>
+        </div>
+
+        <div class="module-grid">
+          <a href="pages/ai-literacy.html" class="module" style="text-decoration: none;">
+            <div class="module__icon"><i data-lucide="brain"></i></div>
+            <h3 class="module__title">AI Literacy</h3>
+            <p class="module__desc">Understand how AI works, its strengths, and its real-world limits.</p>
+            <div class="module__meta"><span>6 lessons</span><span class="badge badge--beginner">Beginner</span></div>
+          </a>
+          <a href="pages/cybersecurity.html" class="module" style="text-decoration: none;">
+            <div class="module__icon"><i data-lucide="shield"></i></div>
+            <h3 class="module__title">Cybersecurity</h3>
+            <p class="module__desc">Recognize threats, avoid phishing, and protect your accounts.</p>
+            <div class="module__meta"><span>5 lessons</span><span class="badge badge--beginner">Beginner</span></div>
+          </a>
+          <a href="pages/digital-privacy.html" class="module" style="text-decoration: none;">
+            <div class="module__icon"><i data-lucide="lock"></i></div>
+            <h3 class="module__title">Digital Privacy</h3>
+            <p class="module__desc">Control your data, understand footprints, and use permissions wisely.</p>
+            <div class="module__meta"><span>5 lessons</span><span class="badge badge--intermediate">Intermediate</span></div>
+          </a>
+          <a href="pages/prompt-engineering.html" class="module" style="text-decoration: none;">
+            <div class="module__icon"><i data-lucide="terminal"></i></div>
+            <h3 class="module__title">Prompt Engineering</h3>
+            <p class="module__desc">Write clear, structured prompts to get reliable AI outputs.</p>
+            <div class="module__meta"><span>8 lessons</span><span class="badge badge--intermediate">Intermediate</span></div>
+          </a>
+          <a href="pages/information-verification.html" class="module" style="text-decoration: none;">
+            <div class="module__icon"><i data-lucide="search-check"></i></div>
+            <h3 class="module__title">Information Verification</h3>
+            <p class="module__desc">Verify sources, spot misinformation, and resist deepfakes.</p>
+            <div class="module__meta"><span>6 lessons</span><span class="badge badge--advanced">Advanced</span></div>
+          </a>
+          <a href="pages/assessment.html" class="module" style="text-decoration: none;">
+            <div class="module__icon"><i data-lucide="clipboard-check"></i></div>
+            <h3 class="module__title">Assessment Center</h3>
+            <p class="module__desc">Test yourself with structured quizzes and track your mastery.</p>
+            <div class="module__meta"><span>6 quizzes</span><span class="badge badge--neutral">All levels</span></div>
+          </a>
+        </div>
+      </section>
+
+      <!-- ============= 6. MY KNOWLEDGE GALAXY ============= -->
+      <section class="section" style="margin-bottom: var(--s8);">
+        <div class="section__header" style="margin-bottom: var(--s5);">
+          <div>
+            <h2 class="section__title">My Knowledge Galaxy</h2>
+            <p class="section__subtitle">Your learning universe.</p>
+          </div>
+          <span class="badge badge--sage" id="galaxyOverallProgress">0% Explored</span>
+        </div>
+
+        <div id="galaxyContainer" class="card" style="background: radial-gradient(circle at 50% 48%, rgba(37, 99, 235, 0.12), transparent 42%), radial-gradient(circle at 20% 30%, rgba(96, 165, 250, 0.12), transparent 25%), radial-gradient(circle at 80% 70%, rgba(37, 99, 235, 0.07), transparent 25%), linear-gradient(145deg, #EEF4FF 0%, #E5F0FF 100%); border: 1px solid #C4D5E7; padding: 0; overflow: hidden; position: relative; border-radius: var(--radius-lg); box-shadow: inset 0 0 48px rgba(37, 99, 235, 0.04);">
+          <canvas id="galaxyCanvas" style="position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0;"></canvas>
+          <div class="flex flex-center" style="justify-content: center; padding: var(--s6); position: relative; z-index: 1;">
+            <svg viewBox="0 0 800 450" width="100%" height="100%" style="max-height: 400px;">
+              <g class="galaxy-lines" stroke="#2563EB" stroke-width="1.5" opacity="1">
+                <line x1="400" y1="225" x2="150" y2="100" />
+                <line x1="400" y1="225" x2="650" y2="100" />
+                <line x1="400" y1="225" x2="200" y2="350" />
+                <line x1="400" y1="225" x2="600" y2="350" />
+                <line x1="400" y1="225" x2="400" y2="60" />
+              </g>
+              <circle cx="400" cy="225" r="45" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="2.5" />
+              <circle cx="400" cy="225" r="35" fill="#DCEBFF" stroke="#2563EB" stroke-opacity="0.8" stroke-width="1.5" />
+              <text x="400" y="220" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="11" fill="#15324B">OVERALL</text>
+              <text id="galaxyOverallPercent" x="400" y="239" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="14" fill="#0F766E">0%</text>
+              <g id="galaxyNodes"></g>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============= 7. ACTIVITY + QUICK ASSESSMENT ============= -->
+      <section class="section grid grid-2" style="align-items:stretch; margin-bottom: var(--s8);">
+        <div class="chart-card">
+          <div class="chart-card__head">
+            <div>
+              <div class="chart-card__title">Learning Activity</div>
+              <div class="chart-card__sub">Minutes studied per day · this week</div>
+            </div>
+            <div class="tabs" data-tabs>
+              <button class="tab tab--active">Week</button>
+              <button class="tab">Month</button>
+            </div>
+          </div>
+
+          <div class="bar-chart" role="img" aria-label="Weekly activity chart">
+            <div class="bar-chart__col"><div class="bar-chart__bar" style="height:38%"></div><span class="bar-chart__label">Mon</span></div>
+            <div class="bar-chart__col"><div class="bar-chart__bar" style="height:62%"></div><span class="bar-chart__label">Tue</span></div>
+            <div class="bar-chart__col"><div class="bar-chart__bar" style="height:45%"></div><span class="bar-chart__label">Wed</span></div>
+            <div class="bar-chart__col"><div class="bar-chart__bar" style="height:78%"></div><span class="bar-chart__label">Thu</span></div>
+            <div class="bar-chart__col"><div class="bar-chart__bar" style="height:55%"></div><span class="bar-chart__label">Fri</span></div>
+            <div class="bar-chart__col"><div class="bar-chart__bar" style="height:30%"></div><span class="bar-chart__label">Sat</span></div>
+            <div class="bar-chart__col"><div class="bar-chart__bar" style="height:22%"></div><span class="bar-chart__label">Sun</span></div>
+          </div>
+
+          <div class="mt-4 flex flex-between flex-center text-sm text-muted">
+            <span>Total this week</span>
+            <span class="font-600" style="color:var(--text-primary);">4h 12m</span>
+          </div>
+        </div>
+
+        <div class="card flex flex-col" style="justify-content:space-between;">
+          <div>
+            <span class="badge badge--sage badge--dot">Quick Assessment</span>
+            <h3 class="mt-4" style="font-size:18px;font-weight:700;letter-spacing:-0.01em;">
+              Ready to test your knowledge?
+            </h3>
+            <p class="text-sm text-muted mt-4" style="line-height:1.65;">
+              A 10-question mixed quiz across AI literacy, cybersecurity, and privacy.
+              Takes about 6 minutes and helps you spot weak areas.
+            </p>
+          </div>
+
+          <div class="mt-5">
+            <div class="progress progress--lg">
+              <div class="progress__fill" data-value="40" style="width:40%"></div>
+            </div>
+            <div class="flex flex-between text-xs text-muted mt-4">
+              <span>4 of 10 questions practiced today</span>
+              <span>Target: 10</span>
+            </div>
+            <div class="flex gap-3 mt-5" style="flex-wrap:wrap;">
+              <a href="pages/assessment.html" class="btn btn--primary">
+                Start quiz <i data-lucide="play"></i>
+              </a>
+              <a href="pages/analytics.html" class="btn btn--secondary">
+                See results
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="footer">
+      <div>© 2025 SafeNet · Phase 2 Content</div>
+      <div class="footer__links">
+        <a href="pages/about.html">About</a>
+        <a href="pages/resources.html">Resources</a>
+        <a href="#">Privacy</a>
+      </div>
+    </footer>
+  </div>
+</div>
+
+<!-- Scripts at the very end -->
+<script src="js/storage.js"></script>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+<script>
+  if (window.lucide) lucide.createIcons();
+</script>
+</body>
+</html>

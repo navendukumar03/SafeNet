@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Phishing Red-Flag Checker · SafeNet</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="../js/theme-bootstrap.js"></script>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/responsive.css" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body data-page="phishing-checker">
+<div class="app">
+  <aside class="sidebar" aria-label="Primary">
+    <a href="../index.html" class="sidebar__brand" aria-label="SafeNet home">
+      <svg class="safenet-mark" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="2" y="2" width="44" height="44" rx="14" fill="#EFF6FF" />
+        <path d="M31 14C28.5 11.5 23.5 11 19.5 13.5C15.5 16 16 21 20.5 23L27.5 26C32 28 32.5 33 28.5 35.5C24.5 38 19.5 37 17 34.5" stroke="#2563EB" stroke-width="3.2" stroke-linecap="round" />
+        <circle cx="31" cy="14" r="2.5" fill="#2563EB" />
+        <circle cx="17" cy="35" r="2.5" fill="#2563EB" />
+      </svg>
+      <div class="safenet-wordmark">
+        <div class="safenet-name">Safe<span>Net</span></div>
+        <div class="safenet-tagline">Empowering Digital Literacy</div>
+      </div>
+    </a>
+
+    <nav class="sidebar__nav">
+      <div class="sidebar__section-label">Overview</div>
+      <a href="../index.html" class="nav-item" data-page="dashboard"><i data-lucide="layout-dashboard"></i> Dashboard</a>
+      <div class="sidebar__section-label">Learning</div>
+      <a href="ai-literacy.html" class="nav-item" data-page="ai-literacy"><i data-lucide="brain"></i> AI Literacy Center</a>
+      <a href="cybersecurity.html" class="nav-item" data-page="cybersecurity"><i data-lucide="shield"></i> Cybersecurity</a>
+      <a href="digital-privacy.html" class="nav-item" data-page="digital-privacy"><i data-lucide="lock"></i> Digital Privacy</a>
+      <a href="prompt-engineering.html" class="nav-item" data-page="prompt-engineering"><i data-lucide="terminal"></i> Prompt Engineering</a>
+      <a href="information-verification.html" class="nav-item" data-page="information-verification"><i data-lucide="search-check"></i> Information Verification</a>
+      <div class="sidebar__section-label">Tools</div>
+      <a href="prompt-studio.html" class="nav-item" data-page="prompt-studio"><i data-lucide="sparkles"></i> Prompt Studio</a>
+      <a href="phishing-checker.html" class="nav-item active" data-page="phishing-checker"><i data-lucide="shield-alert"></i> Phishing Checker</a>
+      <div class="sidebar__section-label">Progress</div>
+      <a href="assessment.html" class="nav-item" data-page="assessment"><i data-lucide="clipboard-check"></i> Assessment Center</a>
+      <a href="analytics.html" class="nav-item" data-page="analytics"><i data-lucide="bar-chart-3"></i> Learning Analytics</a>
+      <div class="sidebar__section-label">More</div>
+      <a href="resources.html" class="nav-item" data-page="resources"><i data-lucide="book-open"></i> Resources</a>
+      <a href="about.html" class="nav-item" data-page="about"><i data-lucide="info"></i> About Project</a>
+    </nav>
+    <div class="sidebar__footer">Phase 2 · Educational Content<br />v0.2 · Learning Platform</div>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <button class="topbar__mobile-toggle" aria-label="Open menu"><i data-lucide="menu"></i></button>
+      <div class="breadcrumb">
+        <i data-lucide="home"></i><span>Hub</span>
+        <i data-lucide="chevron-right"></i><strong>Phishing Checker</strong>
+      </div>
+      <div class="topbar__spacer"></div>
+      <div class="search" style="position: relative;">
+        <i data-lucide="search"></i>
+        <input type="search" aria-label="Search" />
+      </div>
+      <button class="icon-btn" aria-label="Notifications"><i data-lucide="bell"></i><span class="icon-btn__dot"></span></button>
+      <div class="avatar" aria-label="Profile">DS</div>
+    </header>
+
+    <main class="content">
+      <section class="section phishing-checker" aria-labelledby="phishingCheckerTitle">
+        <header class="phishing-checker__header">
+          <div class="phishing-checker__icon" aria-hidden="true"><i data-lucide="shield-alert"></i></div>
+          <div>
+            <span class="phishing-checker__eyebrow">Privacy-first safety tool</span>
+            <h1 class="section__title" id="phishingCheckerTitle">Phishing Red-Flag Checker</h1>
+            <p class="section__subtitle">Check a suspicious email, text, or message for common warning signs before you respond.</p>
+          </div>
+        </header>
+
+        <div class="phishing-checker__privacy" role="note">
+          <i data-lucide="lock-keyhole" aria-hidden="true"></i>
+          <p><strong>Your message stays on this device.</strong> The checker works in your browser; it does not send or save what you paste.</p>
+        </div>
+
+        <section class="card phishing-checker__input-card" aria-labelledby="phishingInputTitle">
+          <div class="phishing-checker__card-heading">
+            <div class="phishing-checker__step">1</div>
+            <div>
+              <h2 id="phishingInputTitle">Paste the message</h2>
+              <p>Remove personal details if you prefer. Never paste passwords or one-time codes.</p>
+            </div>
+          </div>
+          <label for="phishingMessage">Message text</label>
+          <textarea id="phishingMessage" maxlength="12000" rows="8" placeholder="Paste an email, text message, or other suspicious message here..."></textarea>
+          <div class="phishing-checker__meta">
+            <span>Up to 12,000 characters · checked locally</span>
+            <span id="phishingCharCount">0 / 12,000</span>
+          </div>
+          <div class="phishing-checker__actions">
+            <button class="btn btn--secondary" id="phishingSampleBtn" type="button"><i data-lucide="flask-conical"></i> Try a sample</button>
+            <div>
+              <button class="btn btn--ghost" id="phishingClearBtn" type="button">Clear</button>
+              <button class="btn btn--primary" id="phishingAnalyzeBtn" type="button"><i data-lucide="scan-search"></i> Check for warning signs</button>
+            </div>
+          </div>
+          <p id="phishingCheckerStatus" class="phishing-checker__status" role="status" aria-live="polite"></p>
+        </section>
+
+        <section id="phishingResults" class="phishing-checker__results" hidden aria-labelledby="phishingResultsTitle" aria-live="polite">
+          <div id="phishingResultBanner" class="phishing-checker__result-banner">
+            <div class="phishing-checker__result-icon"><i data-lucide="triangle-alert" aria-hidden="true"></i></div>
+            <div>
+              <h2 id="phishingResultsTitle"></h2>
+              <p id="phishingResultSummary"></p>
+            </div>
+          </div>
+          <div id="phishingFindingsSection" class="phishing-checker__findings">
+            <h3>What to look out for</h3>
+            <ul id="phishingFindings"></ul>
+          </div>
+          <div class="phishing-checker__next-steps">
+            <h3><i data-lucide="shield-check" aria-hidden="true"></i> Safer next steps</h3>
+            <ul>
+              <li>Do not reply, open attachments, or follow unexpected links.</li>
+              <li>Check your account by opening its official app or typing its known website address yourself.</li>
+              <li>Contact the sender using a phone number or address you already trust.</li>
+              <li>Never share passwords, one-time codes, or recovery phrases in response to a message.</li>
+            </ul>
+          </div>
+          <p class="phishing-checker__disclaimer">This checker only looks for common text patterns. It cannot verify who sent a message or confirm whether a link is safe. No warning signs does not mean a message is safe.</p>
+        </section>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>© 2025 SafeNet · Phase 2 Content</div>
+      <div class="footer__links"><a href="about.html">About</a><a href="resources.html">Resources</a><a href="#">Privacy</a></div>
+    </footer>
+  </div>
+</div>
+<script src="../js/storage.js"></script>
+<script src="../js/data.js"></script>
+<script src="../js/app.js"></script>
+<script>if (window.lucide) lucide.createIcons();</script>
+</body>
+</html>

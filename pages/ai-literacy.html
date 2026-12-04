@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Literacy Center · SafeNet  </title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="../js/theme-bootstrap.js"></script>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/responsive.css" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body data-page="ai-literacy">
+<div class="app">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar" aria-label="Primary">
+    <a href="../index.html" class="sidebar__brand" aria-label="SafeNet home">
+
+      <svg class="safenet-mark"
+          viewBox="0 0 48 48"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg">
+
+        <rect x="2" y="2" width="44" height="44" rx="14"
+              fill="#EFF6FF"/>
+
+        <path d="M31 14C28.5 11.5 23.5 11 19.5 13.5C15.5 16 16 21 20.5 23L27.5 26C32 28 32.5 33 28.5 35.5C24.5 38 19.5 37 17 34.5"
+              stroke="#2563EB"
+              stroke-width="3.2"
+              stroke-linecap="round"/>
+
+        <circle cx="31" cy="14" r="2.5" fill="#2563EB"/>
+        <circle cx="17" cy="35" r="2.5" fill="#2563EB"/>
+
+      </svg>
+
+      <div class="safenet-wordmark">
+        <div class="safenet-name">
+          Safe<span>Net</span>
+        </div>
+        <div class="safenet-tagline">
+          Empowering Digital Literacy
+        </div>
+      </div>
+
+    </a>
+
+    <nav class="sidebar__nav">
+      <div class="sidebar__section-label">Overview</div>
+      <a href="../index.html" class="nav-item" data-page="dashboard"><i data-lucide="layout-dashboard"></i> Dashboard</a>
+      <div class="sidebar__section-label">Learning</div>
+      <a href="ai-literacy.html" class="nav-item" data-page="ai-literacy"><i data-lucide="brain"></i> AI Literacy Center</a>
+      <a href="cybersecurity.html" class="nav-item" data-page="cybersecurity"><i data-lucide="shield"></i> Cybersecurity</a>
+      <a href="digital-privacy.html" class="nav-item" data-page="digital-privacy"><i data-lucide="lock"></i> Digital Privacy</a>
+      <a href="prompt-engineering.html" class="nav-item" data-page="prompt-engineering"><i data-lucide="terminal"></i> Prompt Engineering</a>
+      <a href="information-verification.html" class="nav-item" data-page="information-verification"><i data-lucide="search-check"></i> Information Verification</a>
+      <div class="sidebar__section-label">Tools</div>
+      <a href="prompt-studio.html" class="nav-item" data-page="prompt-studio"><i data-lucide="sparkles"></i> Prompt Studio</a>
+      <a href="phishing-checker.html" class="nav-item" data-page="phishing-checker"><i data-lucide="shield-alert"></i> Phishing Checker</a>
+      <div class="sidebar__section-label">Progress</div>
+      <a href="assessment.html" class="nav-item" data-page="assessment"><i data-lucide="clipboard-check"></i> Assessment Center</a>
+      <a href="analytics.html" class="nav-item" data-page="analytics"><i data-lucide="bar-chart-3"></i> Learning Analytics</a>
+      <div class="sidebar__section-label">More</div>
+      <a href="resources.html" class="nav-item" data-page="resources"><i data-lucide="book-open"></i> Resources</a>
+      <a href="about.html" class="nav-item" data-page="about"><i data-lucide="info"></i> About Project</a>
+    </nav>
+    <div class="sidebar__footer">Phase 2 · Educational Content<br />v0.2 · Learning Platform</div>
+  </aside>
+
+  <div class="main">
+    <!-- TOPBAR -->
+    <header class="topbar">
+      <button class="topbar__mobile-toggle" aria-label="Open menu"><i data-lucide="menu"></i></button>
+      <div class="breadcrumb">
+        <i data-lucide="home"></i><span>Hub</span>
+        <i data-lucide="chevron-right"></i><strong>AI Literacy Center</strong>
+      </div>
+      <div class="topbar__spacer"></div>
+      <div class="search" style="position: relative;">
+        <i data-lucide="search"></i>
+        <input type="search" aria-label="Search" />
+      </div>
+      <button class="icon-btn" aria-label="Notifications"><i data-lucide="bell"></i><span class="icon-btn__dot"></span></button>
+      <div class="avatar">DS</div>
+    </header>
+
+    <main class="content">
+
+
+      <!-- HERO -->
+      <section class="hero" style="margin-bottom: var(--s8);">
+        <div>
+          <div class="hero__eyebrow">Module 1 · Beginner Level</div>
+          <h1 class="hero__title">Artificial Intelligence Fundamentals</h1>
+          <p class="hero__subtitle">
+            Understand what AI actually is, how it evolved, and the differences between 
+            Narrow, General, and Superintelligence. Estimated time: 30 mins.
+          </p>
+        </div>
+        <div class="hero__art" aria-hidden="true">
+          <svg viewBox="0 0 320 280" width="100%" height="100%">
+            <circle cx="160" cy="140" r="100" fill="#FFFFFF" opacity="0.88"/>
+            <g stroke="#2563EB" stroke-width="2" fill="none" opacity="0.8">
+              <circle cx="160" cy="110" r="30"/>
+              <circle cx="110" cy="180" r="20"/>
+              <circle cx="210" cy="180" r="20"/>
+            </g>
+            <g stroke="#15324B" stroke-opacity="0.45" stroke-width="1.5">
+              <line x1="160" y1="110" x2="110" y2="180"/>
+              <line x1="160" y1="110" x2="210" y2="180"/>
+              <line x1="110" y1="180" x2="210" y2="180"/>
+            </g>
+            <circle cx="160" cy="110" r="8" fill="#0F766E"/>
+            <circle cx="110" cy="180" r="6" fill="#2563EB"/>
+            <circle cx="210" cy="180" r="6" fill="#2563EB"/>
+          </svg>
+        </div>
+      </section>
+
+
+      <!-- READING LAYOUT (DYNAMIC) -->
+      <article class="reading-layout lesson-content">
+        
+        <div class="callout callout--info" style="margin-bottom: var(--s6);">
+          <i data-lucide="info"></i>
+          <div>
+            <strong>Learning Objective:</strong> By the end of this module, you will be able to define Artificial Intelligence, differentiate it from traditional programming, and explain the three evolutionary types of AI.
+          </div>
+        </div>
+
+        <!-- JS Engine injects the chapters and lessons here -->
+        <div id="lessonContainer"></div>
+
+        <!-- Next Steps Footer -->
+        <hr class="divider" style="margin: var(--s8) 0;" />
+        <div class="flex flex-between flex-center">
+          <div>
+            <div class="font-600">Up Next: Machine Learning Fundamentals</div>
+            <div class="text-sm text-muted">Supervised, Unsupervised, and Reinforcement Learning.</div>
+          </div>
+          <a href="../index.html" class="btn btn--primary">Back to Dashboard</a>
+        </div>
+
+      </article>
+
+    </main>
+
+    <footer class="footer">
+      <div>© 2025 SafeNet   · Phase 2 Content</div>
+      <div class="footer__links"><a href="about.html">About</a><a href="resources.html">Resources</a><a href="#">Privacy</a></div>
+    </footer>
+  </div>
+</div>
+
+<!-- 1. Load Storage Engine -->
+<script src="../js/storage.js"></script>
+
+<!-- 2. Load Learning Data -->
+<script src="../js/data.js"></script>
+
+<!-- 3. Load App Logic -->
+<script src="../js/app.js"></script>
+
+<!-- 4. Initialize Icons -->
+<script>if (window.lucide) lucide.createIcons();</script>
+</body>
+</html>

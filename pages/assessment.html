@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Assessment Center · SafeNet  </title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="../js/theme-bootstrap.js"></script>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/responsive.css" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body data-page="assessment">
+<div class="app">
+
+  <aside class="sidebar" aria-label="Primary">
+    <a href="../index.html" class="sidebar__brand" aria-label="SafeNet home">
+
+      <svg class="safenet-mark"
+          viewBox="0 0 48 48"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg">
+
+        <rect x="2" y="2" width="44" height="44" rx="14"
+              fill="#EFF6FF"/>
+
+        <path d="M31 14C28.5 11.5 23.5 11 19.5 13.5C15.5 16 16 21 20.5 23L27.5 26C32 28 32.5 33 28.5 35.5C24.5 38 19.5 37 17 34.5"
+              stroke="#2563EB"
+              stroke-width="3.2"
+              stroke-linecap="round"/>
+
+        <circle cx="31" cy="14" r="2.5" fill="#2563EB"/>
+        <circle cx="17" cy="35" r="2.5" fill="#2563EB"/>
+
+      </svg>
+
+      <div class="safenet-wordmark">
+        <div class="safenet-name">
+          Safe<span>Net</span>
+        </div>
+        <div class="safenet-tagline">
+          Empowering Digital Literacy
+        </div>
+      </div>
+
+    </a>
+
+    <nav class="sidebar__nav">
+      <div class="sidebar__section-label">Overview</div>
+      <a href="../index.html" class="nav-item" data-page="dashboard"><i data-lucide="layout-dashboard"></i> Dashboard</a>
+      <div class="sidebar__section-label">Learning</div>
+      <a href="ai-literacy.html" class="nav-item" data-page="ai-literacy"><i data-lucide="brain"></i> AI Literacy Center</a>
+      <a href="cybersecurity.html" class="nav-item" data-page="cybersecurity"><i data-lucide="shield"></i> Cybersecurity</a>
+      <a href="digital-privacy.html" class="nav-item" data-page="digital-privacy"><i data-lucide="lock"></i> Digital Privacy</a>
+      <a href="prompt-engineering.html" class="nav-item" data-page="prompt-engineering"><i data-lucide="terminal"></i> Prompt Engineering</a>
+      <a href="information-verification.html" class="nav-item" data-page="information-verification"><i data-lucide="search-check"></i> Information Verification</a>
+      <div class="sidebar__section-label">Tools</div>
+      <a href="prompt-studio.html" class="nav-item" data-page="prompt-studio"><i data-lucide="sparkles"></i> Prompt Studio</a>
+      <a href="phishing-checker.html" class="nav-item" data-page="phishing-checker"><i data-lucide="shield-alert"></i> Phishing Checker</a>
+      <div class="sidebar__section-label">Progress</div>
+      <a href="assessment.html" class="nav-item" data-page="assessment"><i data-lucide="clipboard-check"></i> Assessment Center</a>
+      <a href="analytics.html" class="nav-item" data-page="analytics"><i data-lucide="bar-chart-3"></i> Learning Analytics</a>
+      <div class="sidebar__section-label">More</div>
+      <a href="resources.html" class="nav-item" data-page="resources"><i data-lucide="book-open"></i> Resources</a>
+      <a href="about.html" class="nav-item" data-page="about"><i data-lucide="info"></i> About Project</a>
+    </nav>
+    <div class="sidebar__footer">Phase 2 · Educational Content<br />v0.2 · Learning Platform</div>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <button class="topbar__mobile-toggle" aria-label="Open menu"><i data-lucide="menu"></i></button>
+      <div class="breadcrumb">
+        <i data-lucide="home"></i><span>Hub</span>
+        <i data-lucide="chevron-right"></i><strong>Assessment Center</strong>
+      </div>
+      <div class="topbar__spacer"></div>
+      <div class="search" style="position: relative;">
+        <i data-lucide="search"></i>
+        <input type="search" aria-label="Search" />
+      </div>
+      <button class="icon-btn" aria-label="Notifications"><i data-lucide="bell"></i><span class="icon-btn__dot"></span></button>
+      <div class="avatar">DS</div>
+    </header>
+
+    <main class="content">
+
+      <!-- QUIZ UI CONTAINER -->
+      <div id="quizContainer">
+        
+        <!-- QUIZ START SCREEN -->
+        <section id="quizStartScreen">
+          <section class="hero" style="margin-bottom: var(--s8);">
+            <div>
+              <div class="hero__eyebrow">Assessment Center</div>
+              <h1 class="hero__title">Test what you’ve learned — and find your gaps.</h1>
+              <p class="hero__subtitle">
+                Take a short quiz to see if you understand the core concepts. 
+                Select a quiz below to begin.
+              </p>
+            </div>
+            <div class="hero__art" aria-hidden="true">
+              <svg viewBox="0 0 320 280" width="100%" height="100%">
+                <circle cx="160" cy="140" r="100" fill="#FFFFFF" opacity="0.88"/>
+                <circle cx="160" cy="140" r="60" fill="none" stroke="#C7D6E8" stroke-width="12"/>
+                <circle cx="160" cy="140" r="60" fill="none" stroke="#2563EB" stroke-width="12" stroke-dasharray="260 377" stroke-linecap="round" transform="rotate(-90 160 140)"/>
+                <text x="160" y="148" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="28" font-weight="700" fill="#15324B">82</text>
+                <text x="160" y="168" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="11" fill="#52677D">avg score</text>
+              </svg>
+            </div>
+          </section>
+
+
+          <section class="section">
+            <div class="section__header">
+              <div>
+                <h2 class="section__title">Available Quizzes</h2>
+                <p class="section__subtitle">Select a topic to test your knowledge.</p>
+              </div>
+            </div>
+            
+            <div class="quiz-grid" id="quizGrid">
+              <!-- JavaScript will populate the quiz cards here -->
+            </div>
+          </section>
+        </section>
+
+        <!-- ACTIVE QUIZ SCREEN (Hidden by default) -->
+        <section id="activeQuizScreen" style="display: none;">
+          <div class="card" style="max-width: 800px; margin: 0 auto; padding: var(--s7);">
+            <div class="flex flex-between flex-center mb-5">
+              <h2 id="activeQuizTitle" class="section__title">Quiz Title</h2>
+              <span id="quizProgressText" class="badge badge--sage">Question 1 of 3</span>
+              <span id="quizScoreText" class="badge badge--sage" style="margin-left: 8px;">Score: 0</span>
+            </div>
+            <div class="progress mb-5">
+              <div id="quizProgressBar" class="progress__fill" style="width: 33%;"></div>
+            </div>
+            
+            <h3 id="questionText" class="mb-5" style="font-size: 18px; line-height: 1.6;">Question goes here?</h3>
+            
+            <div id="optionsContainer" class="flex flex-col gap-3 mb-6">
+              <!-- Options injected by JS -->
+            </div>
+
+            <div id="quizFeedback" class="knowledge-check" style="display: none;">
+              <h4 id="feedbackTitle"><i data-lucide="check-circle"></i> Correct!</h4>
+              <p id="feedbackText" class="text-sm"></p>
+            </div>
+
+            <div class="flex flex-between flex-center mt-6 pt-5" style="border-top: 1px solid var(--border);">
+              <button class="btn btn--ghost" onclick="location.reload()">Quit Quiz</button>
+              <button id="nextQuestionBtn" class="btn btn--primary" disabled>Next Question <i data-lucide="arrow-right"></i></button>
+            </div>
+          </div>
+        </section>
+
+        <!-- RESULTS SCREEN (Hidden by default) -->
+        <section id="quizResultsScreen" style="display: none;">
+          <div class="card text-center" style="max-width: 600px; margin: 0 auto; padding: var(--s8);">
+            <div class="achievement__medal mx-auto" style="width: 80px; height: 80px; margin-bottom: var(--s5);">
+              <i data-lucide="trophy" style="width: 40px; height: 40px;"></i>
+            </div>
+            <h2 class="section__title mb-4">Quiz Complete!</h2>
+            <p class="text-muted mb-5">You scored:</p>
+            
+            <div class="stat__value" style="font-size: 48px; color: var(--accent);" id="finalScoreText">80%</div>
+            <p class="text-sm text-muted mt-4" id="finalScoreDetail">You got 4 out of 5 questions correct.</p>
+            
+            <div class="flex gap-3 mt-6" style="justify-content: center;">
+              <button class="btn btn--primary" onclick="location.reload()">Take Another Quiz</button>
+              <a href="../index.html" class="btn btn--secondary">Return to Dashboard</a>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div>© 2025 SafeNet   · Phase 2 Content</div>
+      <div class="footer__links"><a href="about.html">About</a><a href="resources.html">Resources</a><a href="#">Privacy</a></div>
+    </footer>
+  </div>
+</div>
+
+<script src="../js/storage.js"></script>
+<script src="../js/data.js"></script>
+<script src="../js/app.js"></script>
+<script>if (window.lucide) lucide.createIcons();</script>
+</body>
+</html>
