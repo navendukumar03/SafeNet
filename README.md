@@ -84,25 +84,40 @@ SafeNet/
 ├── proxy.php
 ├── README.md
 ├── assets/
+│   └── tutor-exercise-effects.svg
 ├── css/
 │   ├── style.css
 │   ├── components.css
 │   └── responsive.css
 ├── js/
 │   ├── app.js
+│   ├── brain-games.js
 │   ├── data.js
 │   ├── storage.js
 │   └── theme-bootstrap.js
-└── pages/
-    ├── about.html
-    ├── ai-literacy.html
-    ├── analytics.html
-    ├── assessment.html
-    ├── cybersecurity.html
-    ├── digital-privacy.html
-    ├── information-verification.html
-    ├── phishing-checker.html
-    ├── prompt-engineering.html
-    ├── prompt-studio.html
-    └── resources.html
+├── pages/
+│   ├── about.html
+│   ├── ai-literacy.html
+│   ├── analytics.html
+│   ├── assessment.html
+│   ├── brain-games.html
+│   ├── cybersecurity.html
+│   ├── digital-privacy.html
+│   ├── information-verification.html
+│   ├── phishing-checker.html
+│   ├── prompt-engineering.html
+│   ├── prompt-studio.html
+│   └── resources.html
+├── games/
+│   ├── andromeda-invaders.html
+│   └── ANDROMEDA-INVADERS-LICENSE.md
+└── screenshots/
+    ├── AI_Tutor.png
+    ├── Assessment_Center.png
+    ├── Dashboard.png
+    ├── Dark_theme.png
+    ├── Learning_Analytics.png
+    ├── Modules.png
+    ├── Profile.png
+    └── Prompt_Studio.png
 ```
