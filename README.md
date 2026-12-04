@@ -39,6 +39,9 @@ SafeNet is a responsive learning platform for digital safety and AI literacy. It
 ### User Profile
 ![Profile](screenshots/Profile.png)
 
+### Dark Theme
+![Profile](screenshots/Dark_theme.png)
+
 
 ## Requirements
 
