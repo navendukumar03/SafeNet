@@ -19,6 +19,19 @@ if (!is_array($request) || !isset($request['messages']) || !is_array($request['m
     respond(400, ['error' => 'The request must contain a messages array.']);
 }
 
+// Load project-local settings for the built-in PHP server. Environment variables take precedence.
+$localEnvPath = __DIR__ . DIRECTORY_SEPARATOR . '.env';
+if (is_file($localEnvPath) && is_readable($localEnvPath)) {
+    $localEnv = parse_ini_file($localEnvPath, false, INI_SCANNER_RAW);
+    if (is_array($localEnv)) {
+        foreach ($localEnv as $name => $value) {
+            if (is_string($name) && is_string($value) && getenv($name) === false) {
+                putenv($name . '=' . $value);
+            }
+        }
+    }
+}
+
 $geminiKey = getenv('GEMINI_API_KEY');
 $groqKey = getenv('GROQ_API_KEY');
 $provider = ($geminiKey !== false && trim($geminiKey) !== '') ? 'gemini' : 'groq';

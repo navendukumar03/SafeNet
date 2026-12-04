@@ -25,23 +25,22 @@ The learning pages and local tools work without an API key; AI-powered features 
 
 ## Run locally with PHP
 
-Open PowerShell in the project folder. Set the Gemini API key in that terminal, then start PHP's built-in development server from the project root:
+Open PowerShell in the project folder, then start PHP's built-in development server from the project root. The ignored `.env` file supplies the Gemini API key automatically:
 
 ```powershell
 cd C:\path\to\SafeNet
-$env:GEMINI_API_KEY = "your-new-gemini-api-key"
 php -S 127.0.0.1:8000
 ```
 
 Open [http://127.0.0.1:8000/](http://127.0.0.1:8000/) in your browser. Stop the server with `Ctrl+C`.
 
-The environment variable must be set in the same terminal before starting PHP. If you change it, restart the server. Keep the key out of source files and version control; the PHP proxy reads it on the server and does not expose it to browser JavaScript. The proxy uses `gemini-3.5-flash-lite` by default; set `GEMINI_MODEL` before starting PHP to use another Gemini model.
+The PHP proxy reads `.env` on the server and does not expose the key to browser JavaScript. `.env` is ignored by Git. If you change the key, restart the server. The proxy uses `gemini-3.5-flash-lite` by default; set `GEMINI_MODEL` before starting PHP to use another Gemini model.
 
 On Windows, the proxy verifies HTTPS using the native Windows certificate store. Other PHP/cURL setups may need a trusted CA bundle configured with `curl.cainfo` in `php.ini`.
 
 For existing Groq setups, `GROQ_API_KEY` remains supported when `GEMINI_API_KEY` is not set.
 
-If an API key was shared in chat, placed in a source file, or committed, revoke it and create a replacement before using the AI features.
+If an API key was shared in chat, placed in a source file, or committed, revoke it and create a replacement before using the AI features. Put the replacement in `.env` as `GEMINI_API_KEY=your-key`; never commit `.env`.
 
 ## Privacy and data
 
