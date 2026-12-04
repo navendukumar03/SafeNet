@@ -15,6 +15,31 @@ SafeNet is a responsive learning platform for digital safety and AI literacy. It
 - A dashboard starfield that animates on interaction, pauses off-screen, and respects reduced-motion preferences.
 - Progress, theme choice, and profile information are saved in the current browser.
 
+
+## Project Screenshots
+
+### Dashboard
+![Dashboard](screenshots/Dashboard.png)
+
+### Learning Modules
+![Modules](screenshots/Modules.png)
+
+### AI Tutor
+![AI Tutor](screenshots/AI_Tutor.png)
+
+### Assessment Center
+![Assessment Center](screenshots/Assessment_Center.png)
+
+### Learning Analytics
+![Learning Analytics](screenshots/Learning_Analytics.png)
+
+### Prompt Studio
+![Prompt Studio](screenshots/Prompt_Studio.png)
+
+### User Profile
+![Profile](screenshots/Profile.png)
+
+
 ## Requirements
 
 - PHP CLI with the cURL extension enabled.
